@@ -1,0 +1,90 @@
+{
+  "projects": {
+    "proj_001": {
+      "name": "Creator Onboarding Revamp",
+      "dri": "Jordan Kim",
+      "department": "Product",
+      "status": "On Track",
+      "priority": 1,
+      "pct_complete": 65,
+      "start_date": "2026-01-15",
+      "deadline": "2026-03-31",
+      "budget": 50000,
+      "actual_spend": 28000,
+      "blockers": [],
+      "milestones": [
+        {
+          "name": "Design complete",
+          "due": "2026-02-01",
+          "completed": true
+        },
+        {
+          "name": "Dev complete",
+          "due": "2026-03-15",
+          "completed": false
+        },
+        {
+          "name": "Launch",
+          "due": "2026-03-31",
+          "completed": false
+        }
+      ]
+    },
+    "proj_002": {
+      "name": "Q1 Creator Recruitment Drive",
+      "dri": "Morgan Chen",
+      "department": "Marketing",
+      "status": "At Risk",
+      "priority": 1,
+      "pct_complete": 30,
+      "start_date": "2026-01-01",
+      "deadline": "2026-03-31",
+      "budget": 30000,
+      "actual_spend": 18000,
+      "blockers": [
+        {
+          "description": "Affiliate link tracking not ready",
+          "owner": "CTO",
+          "resolved": false
+        }
+      ],
+      "milestones": [
+        {
+          "name": "Outreach system live",
+          "due": "2026-01-31",
+          "completed": false
+        },
+        {
+          "name": "50 creators onboarded",
+          "due": "2026-02-28",
+          "completed": false
+        }
+      ]
+    },
+    "proj_003": {
+      "name": "Financial Dashboard v1",
+      "dri": "Alex Rivera",
+      "department": "Engineering",
+      "status": "Complete",
+      "priority": 2,
+      "pct_complete": 100,
+      "start_date": "2026-01-01",
+      "deadline": "2026-02-15",
+      "budget": 10000,
+      "actual_spend": 9500,
+      "blockers": [],
+      "milestones": [
+        {
+          "name": "Build complete",
+          "due": "2026-02-10",
+          "completed": true
+        },
+        {
+          "name": "Deployed",
+          "due": "2026-02-15",
+          "completed": true
+        }
+      ]
+    }
+  }
+}

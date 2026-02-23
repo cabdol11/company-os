@@ -1,0 +1,132 @@
+[
+  {
+    "date": "2025-12-08T09:22:07.406604",
+    "overall": 55.0,
+    "components": {
+      "Financial Health": 50.0,
+      "Talent Health": 60.0,
+      "Operational Health": 55.0,
+      "Strategic Progress": 45.0
+    }
+  },
+  {
+    "date": "2025-12-15T09:22:07.406667",
+    "overall": 57.5,
+    "components": {
+      "Financial Health": 53.0,
+      "Talent Health": 62.0,
+      "Operational Health": 57.5,
+      "Strategic Progress": 48.75
+    }
+  },
+  {
+    "date": "2025-12-22T09:22:07.406674",
+    "overall": 60.0,
+    "components": {
+      "Financial Health": 56.0,
+      "Talent Health": 64.0,
+      "Operational Health": 60.0,
+      "Strategic Progress": 52.5
+    }
+  },
+  {
+    "date": "2025-12-29T09:22:07.406680",
+    "overall": 62.5,
+    "components": {
+      "Financial Health": 59.0,
+      "Talent Health": 66.0,
+      "Operational Health": 62.5,
+      "Strategic Progress": 56.25
+    }
+  },
+  {
+    "date": "2026-01-05T09:22:07.406685",
+    "overall": 65.0,
+    "components": {
+      "Financial Health": 62.0,
+      "Talent Health": 68.0,
+      "Operational Health": 65.0,
+      "Strategic Progress": 60.0
+    }
+  },
+  {
+    "date": "2026-01-12T09:22:07.406690",
+    "overall": 67.5,
+    "components": {
+      "Financial Health": 65.0,
+      "Talent Health": 70.0,
+      "Operational Health": 67.5,
+      "Strategic Progress": 63.75
+    }
+  },
+  {
+    "date": "2026-01-19T09:22:07.406695",
+    "overall": 70.0,
+    "components": {
+      "Financial Health": 68.0,
+      "Talent Health": 72.0,
+      "Operational Health": 70.0,
+      "Strategic Progress": 67.5
+    }
+  },
+  {
+    "date": "2026-01-26T09:22:07.406700",
+    "overall": 72.5,
+    "components": {
+      "Financial Health": 71.0,
+      "Talent Health": 74.0,
+      "Operational Health": 72.5,
+      "Strategic Progress": 71.25
+    }
+  },
+  {
+    "date": "2026-02-02T09:22:07.406705",
+    "overall": 75.0,
+    "components": {
+      "Financial Health": 74.0,
+      "Talent Health": 76.0,
+      "Operational Health": 75.0,
+      "Strategic Progress": 75.0
+    }
+  },
+  {
+    "date": "2026-02-09T09:22:07.406710",
+    "overall": 77.5,
+    "components": {
+      "Financial Health": 77.0,
+      "Talent Health": 78.0,
+      "Operational Health": 77.5,
+      "Strategic Progress": 78.75
+    }
+  },
+  {
+    "date": "2026-02-16T09:22:07.406718",
+    "overall": 80.0,
+    "components": {
+      "Financial Health": 80.0,
+      "Talent Health": 80.0,
+      "Operational Health": 80.0,
+      "Strategic Progress": 82.5
+    }
+  },
+  {
+    "date": "2026-02-23T09:22:07.406727",
+    "overall": 82.5,
+    "components": {
+      "Financial Health": 83.0,
+      "Talent Health": 82.0,
+      "Operational Health": 82.5,
+      "Strategic Progress": 86.25
+    }
+  },
+  {
+    "date": "2026-02-23T09:22:07.492388",
+    "overall": 60.0,
+    "components": {
+      "Financial Health": 75.0,
+      "Talent Health": 50.0,
+      "Operational Health": 42.5,
+      "Strategic Progress": 72.0
+    }
+  }
+]

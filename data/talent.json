@@ -1,0 +1,70 @@
+{
+  "employees": {
+    "emp_001": {
+      "name": "Alex Rivera",
+      "department": "Engineering",
+      "level": "IC3",
+      "status": "active",
+      "start_date": "2023-03-01",
+      "manager": "CTO",
+      "latest_rating": 4,
+      "flight_risk": false
+    },
+    "emp_002": {
+      "name": "Jordan Kim",
+      "department": "Product",
+      "level": "IC4",
+      "status": "active",
+      "start_date": "2022-08-15",
+      "manager": "CPO",
+      "latest_rating": 5,
+      "flight_risk": false
+    },
+    "emp_003": {
+      "name": "Sam Patel",
+      "department": "Sales",
+      "level": "IC2",
+      "status": "active",
+      "start_date": "2024-01-10",
+      "manager": "VP Sales",
+      "latest_rating": 3,
+      "flight_risk": true
+    },
+    "emp_004": {
+      "name": "Morgan Chen",
+      "department": "Marketing",
+      "level": "IC3",
+      "status": "active",
+      "start_date": "2023-06-20",
+      "manager": "CMO",
+      "latest_rating": 4,
+      "flight_risk": false
+    },
+    "emp_005": {
+      "name": "Taylor Brooks",
+      "department": "Engineering",
+      "level": "IC2",
+      "status": "pip",
+      "start_date": "2024-03-01",
+      "manager": "CTO",
+      "latest_rating": 2,
+      "flight_risk": false
+    }
+  },
+  "attrition_log": [
+    {
+      "name": "Former Employee 1",
+      "date": "2025-11-15",
+      "type": "voluntary",
+      "regrettable": true,
+      "reason": "Compensation"
+    },
+    {
+      "name": "Former Employee 2",
+      "date": "2025-08-01",
+      "type": "voluntary",
+      "regrettable": false,
+      "reason": "Career change"
+    }
+  ]
+}
